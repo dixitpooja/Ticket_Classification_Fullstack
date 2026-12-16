@@ -1,0 +1,6 @@
+# Recommended Python 3.11 (64-bit). fasttext-wheel imports as fasttext.
+numpy==1.26.4
+fasttext-wheel==0.9.2
+scikit-learn==1.5.2
+fastapi==0.115.6
+uvicorn==0.34.0

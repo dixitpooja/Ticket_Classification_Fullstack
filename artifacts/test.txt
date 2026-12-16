@@ -1,0 +1,32 @@
+__label__cybersecurity phishing email suspicious message asks me to enter credentials
+__label__email_support email signature configure standard signature in mail client
+__label__hardware monitor flicker display flickers even with another cable
+__label__payroll salary revision new salary grade not updated in payroll
+__label__payroll payment confirmation need confirmation salary transfer completed
+__label__cybersecurity data exposure private company file appears publicly accessible
+__label__general_it it onboarding request standard technology onboarding checklist
+__label__hardware memory upgrade request additional physical ram for workstation
+__label__email_support outlook profile configure corporate outlook mailbox profile
+__label__network dhcp failure laptop cannot obtain an ip address
+__label__access_management password expired account password expired and needs renewal
+__label__general_it service request query how do i submit a technology support request
+__label__payroll salary arrears pending salary adjustment not paid
+__label__email_support shared mailbox need to configure department shared mailbox
+__label__general_it ticket enquiry how to follow up on an existing it support request
+__label__software office application word document editor freezes after launch
+__label__software operating system bug windows settings application freezes
+__label__network ip conflict two computers have the same network ip address
+__label__cybersecurity suspicious link email contains link that may steal information
+__label__access_management account disabled my employee account was deactivated in error
+__label__cybersecurity malware warning antivirus detected a malicious file on computer
+__label__hardware headset fault audio headset cable is broken
+__label__email_support calendar invite meeting invitation not appearing in email calendar
+__label__software application uninstall remove obsolete approved software
+__label__payroll pay discrepancy received less salary than expected
+__label__access_management permission denied do not have rights to open internal portal
+__label__software operating system update windows update installation fails
+__label__network vpn disconnects repeatedly remote tunnel drops every few minutes
+__label__network switch port network cable connected but switch port is inactive
+__label__hardware mouse failure usb mouse no longer registers clicks
+__label__access_management new group membership add account to approved access group
+__label__general_it it documentation where are general employee it guides stored

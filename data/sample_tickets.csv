@@ -1,0 +1,161 @@
+subject,description,category
+VPN disconnects repeatedly,Remote tunnel drops every few minutes,network
+Office Wi-Fi unavailable,Cannot join the wireless network,network
+Slow internet,Web pages take a long time to load on office network,network
+Ethernet failure,Wired network adapter shows no connection,network
+DNS problem,Domain names cannot be resolved,network
+Router issue,Office router keeps restarting,network
+IP conflict,Two computers have the same network IP address,network
+Packet loss,Network diagnostic shows dropped packets,network
+Proxy connection,Corporate proxy is unreachable,network
+Network outage,Entire floor lost internet access,network
+VPN timeout,Remote access tunnel cannot establish a connection,network
+Unstable wireless,Wi-Fi signal disappears near conference room,network
+DHCP failure,Laptop cannot obtain an IP address,network
+Firewall connection,Approved internal website is blocked by network firewall,network
+Switch port,Network cable connected but switch port is inactive,network
+Bandwidth issue,Large downloads saturate office internet,network
+Guest Wi-Fi,Visitors cannot access the guest wireless network,network
+Network latency,High ping to internal servers,network
+Access point down,Wireless access point stopped broadcasting,network
+Remote network,Cannot reach intranet over VPN,network
+Laptop battery,Battery does not charge even when plugged in,hardware
+Broken keyboard,Several physical keys no longer respond,hardware
+Monitor blank,External display stays black when powered on,hardware
+Mouse failure,USB mouse no longer registers clicks,hardware
+Laptop overheating,Fan is loud and device becomes very hot,hardware
+Cracked screen,Laptop display glass is physically damaged,hardware
+Printer jam,Paper stuck inside office printer,hardware
+USB port damage,Connector is loose and devices disconnect,hardware
+Hard drive issue,Computer disk makes unusual noises,hardware
+Power adapter,Laptop charger cable is damaged,hardware
+Faulty webcam,Built-in camera is physically broken,hardware
+Desktop power,PC does not turn on when power button pressed,hardware
+Broken hinge,Laptop hinge has snapped,hardware
+Memory upgrade,Request additional physical RAM for workstation,hardware
+Headset fault,Audio headset cable is broken,hardware
+Monitor flicker,Display flickers even with another cable,hardware
+Docking station,Dock does not supply power to laptop,hardware
+Battery replacement,Laptop battery drains instantly,hardware
+Printer toner,Replace empty toner cartridge,hardware
+Touchpad failure,Physical touchpad does not respond,hardware
+Application crash,Spreadsheet application closes unexpectedly,software
+Install editor,Need approved code editor installed,software
+Operating system update,Windows update installation fails,software
+Browser issue,Browser keeps crashing when opening tabs,software
+Office application,Word document editor freezes after launch,software
+Software licence,Activation error in approved design application,software
+PDF reader error,PDF application fails to open files,software
+Spreadsheet formula,Excel returns errors after recent update,software
+Desktop application,Installed accounting program will not start,software
+Package installation,Software installer stops with error message,software
+Application compatibility,Program does not run on new operating system,software
+Teams crash,Desktop meeting application unexpectedly exits,software
+Bug report,Internal tool displays an error when saving,software
+Application uninstall,Remove obsolete approved software,software
+Operating system bug,Windows settings application freezes,software
+Code editor issue,Editor extension fails to load,software
+Software patch,Request update to licensed desktop program,software
+Application setup,Configure approved database client software,software
+Document export,Presentation software cannot export slides,software
+Application performance,Spreadsheet program runs slowly with large file,software
+Password forgotten,Cannot log in because I forgot my account password,access_management
+Locked account,Too many failed sign in attempts locked my account,access_management
+Reset credentials,Please reset my employee portal password,access_management
+New user account,Create login for newly joined employee,access_management
+Permission request,Need access to shared project folder,access_management
+MFA enrollment,Register a new authenticator for my account,access_management
+Account disabled,My employee account was deactivated in error,access_management
+Permission denied,Do not have rights to open internal portal,access_management
+Change role,Update user privileges for new team role,access_management
+SSO issue,Single sign on rejects my credentials,access_management
+Password expired,Account password expired and needs renewal,access_management
+Access revocation,Remove permissions for departed employee,access_management
+Authentication error,Login fails after entering correct credentials,access_management
+Unlock profile,Please unlock my account after failed attempts,access_management
+New group membership,Add account to approved access group,access_management
+Reset MFA,Lost authentication device and need reset,access_management
+Login setup,Activate account for new intern,access_management
+Role permissions,Request read-only access to project materials,access_management
+Credential renewal,Need to update old account credentials,access_management
+Portal login,Cannot sign into employee portal with valid password,access_management
+Phishing email,Suspicious message asks me to enter credentials,cybersecurity
+Malware warning,Antivirus detected a malicious file on computer,cybersecurity
+Unusual login,Unknown device attempted to access my account,cybersecurity
+Suspicious attachment,Received a strange attachment from unknown sender,cybersecurity
+Potential data breach,Confidential records may have been exposed,cybersecurity
+Ransomware alert,Files suddenly encrypted and ransom note displayed,cybersecurity
+Malicious website,Browser opened suspected fraudulent website,cybersecurity
+Security incident,Unauthorized activity detected on workstation,cybersecurity
+Virus scan,Security tool identified possible infection,cybersecurity
+Credential theft,Entered password on fake sign in page,cybersecurity
+Unknown software,Unexpected executable appeared on desktop,cybersecurity
+Suspicious link,Email contains link that may steal information,cybersecurity
+Unauthorized access,Someone appears to have accessed restricted data,cybersecurity
+Antivirus quarantine,Endpoint security quarantined malicious program,cybersecurity
+Social engineering,Caller impersonated IT and requested password,cybersecurity
+Compromised account,Account sending messages without my knowledge,cybersecurity
+Security alert,Endpoint protection warns of suspicious behavior,cybersecurity
+Data exposure,Private company file appears publicly accessible,cybersecurity
+Malicious USB,Unknown removable drive triggered malware alert,cybersecurity
+Fraudulent message,Possible phishing attempt targeting employee accounts,cybersecurity
+Salary missing,Monthly salary has not been credited,payroll
+Payslip correction,Incorrect amount shown on salary slip,payroll
+Tax deduction,Payroll tax deduction appears incorrect,payroll
+Bank details,Update salary payment bank account,payroll
+Overtime payment,Overtime wages missing from this month salary,payroll
+Bonus query,Annual bonus not reflected in payroll,payroll
+Salary arrears,Pending salary adjustment not paid,payroll
+Reimbursement,Approved payroll reimbursement is missing,payroll
+Pay discrepancy,Received less salary than expected,payroll
+Provident fund,Payroll retirement contribution seems incorrect,payroll
+Salary certificate,Need official salary certificate,payroll
+Pay cycle,When will this month salary be deposited,payroll
+Payroll statement,Request historical salary slips,payroll
+Incorrect deduction,Unexpected amount deducted from monthly pay,payroll
+Allowance issue,Travel allowance absent from payslip,payroll
+Final settlement,Query regarding final salary settlement,payroll
+Tax form,Request annual payroll tax statement,payroll
+Joining salary,First month salary has not arrived,payroll
+Salary revision,New salary grade not updated in payroll,payroll
+Payment confirmation,Need confirmation salary transfer completed,payroll
+Mailbox full,Cannot receive new mail because mailbox storage is full,email_support
+Email delivery,Outgoing messages are stuck in outbox,email_support
+Mail client setup,Configure corporate mailbox in desktop mail client,email_support
+Shared mailbox,Need to configure department shared mailbox,email_support
+Missing emails,Messages disappeared from inbox after synchronization,email_support
+Email bounce,Recipient receives delivery failure notification,email_support
+Calendar invite,Meeting invitation not appearing in email calendar,email_support
+Mailbox archive,Need assistance archiving older email messages,email_support
+Email signature,Configure standard signature in mail client,email_support
+Mail sync,Messages not syncing between phone and desktop mailbox,email_support
+Distribution list,Help create department mailing list,email_support
+Mail forwarding,Configure approved automatic mail forwarding,email_support
+Email draft,Draft messages are not saved in mail client,email_support
+Calendar sync,Email calendar events do not synchronize,email_support
+Mailbox quota,Request additional mailbox storage quota,email_support
+Mail attachment,Cannot attach large document to ordinary email,email_support
+Email search,Mailbox search does not find existing messages,email_support
+Outlook profile,Configure corporate Outlook mailbox profile,email_support
+Mail rules,Inbox filtering rules are not working,email_support
+Email receiving,Mail server not delivering incoming messages,email_support
+New employee setup,What IT services are available for my induction,general_it
+IT help contact,Need contact details for general IT assistance,general_it
+Service request query,How do I submit a technology support request,general_it
+Asset inventory,Request information on company IT asset collection,general_it
+IT policy,Where can I find general technology usage policy,general_it
+Training session,Need introductory training on company IT services,general_it
+Equipment handover,Arrange return of assigned IT equipment on departure,general_it
+General assistance,Not sure which IT team handles my question,general_it
+Support hours,What are the operating hours for IT helpdesk,general_it
+Service catalogue,Request list of available IT services,general_it
+IT orientation,Need overview of workplace technology resources,general_it
+Technology request,How do I request an approved new technology service,general_it
+IT consultation,Need guidance choosing a workplace technology solution,general_it
+Ticket enquiry,How to follow up on an existing IT support request,general_it
+IT documentation,Where are general employee IT guides stored,general_it
+Support escalation,Would like to escalate an unresolved service request,general_it
+IT onboarding,Request standard technology onboarding checklist,general_it
+Service feedback,Want to provide feedback about helpdesk experience,general_it
+IT assistance scheduling,Arrange general technology support appointment,general_it
+Service desk information,Need details about how the IT service desk operates,general_it

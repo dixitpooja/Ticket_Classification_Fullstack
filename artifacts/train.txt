@@ -1,0 +1,128 @@
+__label__network network latency high ping to internal servers
+__label__email_support email receiving mail server not delivering incoming messages
+__label__access_management portal login cannot sign into employee portal with valid password
+__label__cybersecurity potential data breach confidential records may have been exposed
+__label__software bug report internal tool displays an error when saving
+__label__hardware touchpad failure physical touchpad does not respond
+__label__general_it it assistance scheduling arrange general technology support appointment
+__label__software pdf reader error pdf application fails to open files
+__label__software software licence activation error in approved design application
+__label__software software patch request update to licensed desktop program
+__label__hardware cracked screen laptop display glass is physically damaged
+__label__software application crash spreadsheet application closes unexpectedly
+__label__hardware hard drive issue computer disk makes unusual noises
+__label__payroll payslip correction incorrect amount shown on salary slip
+__label__email_support missing emails messages disappeared from inbox after synchronization
+__label__payroll tax deduction payroll tax deduction appears incorrect
+__label__software application setup configure approved database client software
+__label__general_it asset inventory request information on company it asset collection
+__label__email_support mailbox full cannot receive new mail because mailbox storage is full
+__label__access_management login setup activate account for new intern
+__label__cybersecurity suspicious attachment received a strange attachment from unknown sender
+__label__email_support mail forwarding configure approved automatic mail forwarding
+__label__payroll allowance issue travel allowance absent from payslip
+__label__network slow internet web pages take a long time to load on office network
+__label__cybersecurity security alert endpoint protection warns of suspicious behavior
+__label__cybersecurity malicious usb unknown removable drive triggered malware alert
+__label__access_management new user account create login for newly joined employee
+__label__hardware faulty webcam built-in camera is physically broken
+__label__general_it it help contact need contact details for general it assistance
+__label__payroll reimbursement approved payroll reimbursement is missing
+__label__access_management access revocation remove permissions for departed employee
+__label__software spreadsheet formula excel returns errors after recent update
+__label__payroll bonus query annual bonus not reflected in payroll
+__label__network network outage entire floor lost internet access
+__label__email_support email draft draft messages are not saved in mail client
+__label__network dns problem domain names cannot be resolved
+__label__software document export presentation software cannot export slides
+__label__software desktop application installed accounting program will not start
+__label__cybersecurity ransomware alert files suddenly encrypted and ransom note displayed
+__label__hardware broken keyboard several physical keys no longer respond
+__label__software application compatibility program does not run on new operating system
+__label__email_support calendar sync email calendar events do not synchronize
+__label__general_it new employee setup what it services are available for my induction
+__label__payroll tax form request annual payroll tax statement
+__label__email_support distribution list help create department mailing list
+__label__access_management authentication error login fails after entering correct credentials
+__label__network access point down wireless access point stopped broadcasting
+__label__cybersecurity unauthorized access someone appears to have accessed restricted data
+__label__general_it service desk information need details about how the it service desk operates
+__label__email_support mailbox archive need assistance archiving older email messages
+__label__access_management change role update user privileges for new team role
+__label__payroll overtime payment overtime wages missing from this month salary
+__label__email_support mail rules inbox filtering rules are not working
+__label__cybersecurity fraudulent message possible phishing attempt targeting employee accounts
+__label__access_management unlock profile please unlock my account after failed attempts
+__label__hardware printer jam paper stuck inside office printer
+__label__access_management locked account too many failed sign in attempts locked my account
+__label__general_it it policy where can i find general technology usage policy
+__label__general_it support escalation would like to escalate an unresolved service request
+__label__software package installation software installer stops with error message
+__label__network ethernet failure wired network adapter shows no connection
+__label__cybersecurity malicious website browser opened suspected fraudulent website
+__label__network bandwidth issue large downloads saturate office internet
+__label__general_it service feedback want to provide feedback about helpdesk experience
+__label__hardware laptop battery battery does not charge even when plugged in
+__label__cybersecurity compromised account account sending messages without my knowledge
+__label__payroll salary certificate need official salary certificate
+__label__general_it technology request how do i request an approved new technology service
+__label__payroll provident fund payroll retirement contribution seems incorrect
+__label__hardware laptop overheating fan is loud and device becomes very hot
+__label__network office wi-fi unavailable cannot join the wireless network
+__label__general_it service catalogue request list of available it services
+__label__network unstable wireless wi-fi signal disappears near conference room
+__label__access_management role permissions request read-only access to project materials
+__label__email_support email search mailbox search does not find existing messages
+__label__access_management reset credentials please reset my employee portal password
+__label__hardware usb port damage connector is loose and devices disconnect
+__label__general_it it orientation need overview of workplace technology resources
+__label__network vpn timeout remote access tunnel cannot establish a connection
+__label__general_it support hours what are the operating hours for it helpdesk
+__label__software teams crash desktop meeting application unexpectedly exits
+__label__software code editor issue editor extension fails to load
+__label__hardware printer toner replace empty toner cartridge
+__label__cybersecurity security incident unauthorized activity detected on workstation
+__label__payroll final settlement query regarding final salary settlement
+__label__general_it equipment handover arrange return of assigned it equipment on departure
+__label__email_support email bounce recipient receives delivery failure notification
+__label__network packet loss network diagnostic shows dropped packets
+__label__access_management credential renewal need to update old account credentials
+__label__network proxy connection corporate proxy is unreachable
+__label__hardware docking station dock does not supply power to laptop
+__label__hardware broken hinge laptop hinge has snapped
+__label__access_management reset mfa lost authentication device and need reset
+__label__hardware desktop power pc does not turn on when power button pressed
+__label__payroll payroll statement request historical salary slips
+__label__cybersecurity unusual login unknown device attempted to access my account
+__label__access_management password forgotten cannot log in because i forgot my account password
+__label__payroll incorrect deduction unexpected amount deducted from monthly pay
+__label__software application performance spreadsheet program runs slowly with large file
+__label__network firewall connection approved internal website is blocked by network firewall
+__label__network remote network cannot reach intranet over vpn
+__label__hardware battery replacement laptop battery drains instantly
+__label__payroll pay cycle when will this month salary be deposited
+__label__cybersecurity unknown software unexpected executable appeared on desktop
+__label__network router issue office router keeps restarting
+__label__email_support mail sync messages not syncing between phone and desktop mailbox
+__label__payroll joining salary first month salary has not arrived
+__label__software browser issue browser keeps crashing when opening tabs
+__label__access_management mfa enrollment register a new authenticator for my account
+__label__general_it it consultation need guidance choosing a workplace technology solution
+__label__general_it general assistance not sure which it team handles my question
+__label__email_support email delivery outgoing messages are stuck in outbox
+__label__email_support mailbox quota request additional mailbox storage quota
+__label__hardware monitor blank external display stays black when powered on
+__label__cybersecurity credential theft entered password on fake sign in page
+__label__network guest wi-fi visitors cannot access the guest wireless network
+__label__software install editor need approved code editor installed
+__label__general_it training session need introductory training on company it services
+__label__hardware power adapter laptop charger cable is damaged
+__label__cybersecurity virus scan security tool identified possible infection
+__label__access_management sso issue single sign on rejects my credentials
+__label__email_support mail client setup configure corporate mailbox in desktop mail client
+__label__cybersecurity antivirus quarantine endpoint security quarantined malicious program
+__label__email_support mail attachment cannot attach large document to ordinary email
+__label__access_management permission request need access to shared project folder
+__label__payroll salary missing monthly salary has not been credited
+__label__payroll bank details update salary payment bank account
+__label__cybersecurity social engineering caller impersonated it and requested password

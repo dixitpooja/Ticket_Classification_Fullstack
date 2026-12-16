@@ -1,0 +1,7 @@
+Health: {'status': 'ok', 'model': 'fastText'}
+VPN problem -> {'category': 'network', 'score': 0.418614}
+Battery issue -> {'category': 'hardware', 'score': 0.975189}
+Password reset -> {'category': 'access_management', 'score': 0.888421}
+Suspicious email -> {'category': 'cybersecurity', 'score': 0.449177}
+API smoke test passed (response format and connectivity, not classification accuracy).
+Invalid input returns HTTP 422
